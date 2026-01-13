@@ -2,7 +2,8 @@
 
 package vt
 
+// Enable VT mode for Windows terminal.
+// Does nothing and returns nil on any other OS.
 func Enable() error {
-	// on any OS except Windows just return nil
 	return nil
 }
