@@ -1,4 +1,4 @@
-# vt-enable
+# vt-enable [![Go Reference](https://pkg.go.dev/badge/github.com/flexits/vt-enable.svg)](https://pkg.go.dev/github.com/flexits/vt-enable)
 
 As Windows 10 and 11 terminals support ANSI escape sequences natively, correct processing requires the so-called *Virtual Terminal Processing Mode* to be enabled. Unfortunately, it's not guaranteed that the VT mode is on by default.
 
@@ -7,7 +7,7 @@ This is a minimalistic package with a single function – enable the VT mode on 
 ## Installation
 
 ```console
-$ go get -u github.com/flexits/vt-enable
+$ go get github.com/flexits/vt-enable@latest
 ```
 
 ## Usage
