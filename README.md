@@ -30,6 +30,8 @@ func main() {
 }
 ```
 
+Alternatively, put the call into the `init()` function.
+
 ## Internals
 
 The operation is based on the WinAPI `SetConsoleMode` call. The pure implementation is provided below,however, the `golang.org/x/sys/windows` package provides convenient wrappers, and the resulting code is much shorter.
