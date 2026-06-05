@@ -15,10 +15,6 @@ func Enable() error {
 	if err != nil {
 		return err
 	}
-	err = windows.SetConsoleMode(h,
+	return windows.SetConsoleMode(h,
 		originalMode|windows.ENABLE_VIRTUAL_TERMINAL_PROCESSING)
-	if err != nil {
-		return err
-	}
-	return nil
 }
